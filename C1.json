@@ -1,0 +1,1550 @@
+{
+ "level": "C1",
+ "lessons": [
+  {
+   "n": 1,
+   "title_en": "Hedging and nuance",
+   "title_ar": "التحفظ والدقة في التعبير",
+   "templates": [
+    {
+     "en": "To some extent, the situation is {x}, though not entirely.",
+     "ar": "إلى حدٍّ ما، الوضعُ {x}، وإن لم يكن كذلك تماماً.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I would tentatively {x} before committing to the plan.",
+     "ar": "أودّ، بتحفّظ، أن {x} قبل الالتزام بالخطة.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "I am, if I may say so, rather {x} about the timeline.",
+     "ar": "أنا، إن جاز لي القول، {x} نوعاً ما بشأن الجدول الزمني.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "The evidence, it seems, is {x}, though I would not rely on it too heavily.",
+     "ar": "الدليلُ، على ما يبدو، {x}، لكنني لا أعوّل عليه كثيراً.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Without wishing to be pedantic, the verdict is {x}.",
+     "ar": "دون أن أبدو متزمتاً، الحكمُ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Perhaps 'unclear' is too strong, but the matter is {x}, at least.",
+     "ar": "ربما تكون كلمة «غير واضح» قوية، لكن الأمر {x}، على الأقل.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I could, in principle, {x} if the terms were clearer.",
+     "ar": "أستطيع، من حيث المبدأ، أن {x} إن كانت الشروط أوضح.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "I may be mistaken, but I believe the meeting starts at {x} o'clock.",
+     "ar": "قد أكون مخطئاً، لكنني أعتقد أن الاجتماع يبدأ الساعة {x}.",
+     "slots": {
+      "x": "clock"
+     }
+    },
+    {
+     "en": "Strictly speaking, the deadline falls on {x}, though some flexibility is possible.",
+     "ar": "بالمعنى الدقيق، يقع الموعد النهائي يوم {x}، وإن كانت ثمة مرونة ممكنة.",
+     "slots": {
+      "x": "days"
+     }
+    },
+    {
+     "en": "I would hesitate to approve {x} without a second reading.",
+     "ar": "أتردد في الموافقة على {x} دون قراءة ثانية.",
+     "slots": {
+      "x": "things_def"
+     }
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title_en": "Softening disagreement",
+   "title_ar": "الاعتراض بلطف",
+   "templates": [
+    {
+     "en": "I see your point, but I'm not sure the matter is {x}.",
+     "ar": "أتفهّم وجهة نظرك، لكنني لست متأكداً من أن الأمرَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "With respect, I would be inclined to {x} rather than rush.",
+     "ar": "مع الاحترام، أميل إلى أن {x} بدلاً من التسرّع.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "I hear what you are saying, but I am {x} about the timing.",
+     "ar": "أسمع ما تقوله، لكنني {x} بشأن التوقيت.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "I take your point, though I would argue the price is {x}.",
+     "ar": "أتفهّم وجهة نظرك، غير أنني أرى أن السعرَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I would not go so far as to call it {x}, though it deserves discussion.",
+     "ar": "لن أذهب إلى حدّ وصفه بأنه {x}، لكنه يستحق النقاش.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "There is some merit in that view, although I suspect the approach is {x}.",
+     "ar": "في هذا الرأي شيء من الصواب، وإن كنت أظنّ أن النهجَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I am afraid I must differ, since the evidence is {x}.",
+     "ar": "أخشى أنني مضطر إلى الاختلاف، إذ الدليلُ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I would respectfully disagree with the premise that the schedule is {x}.",
+     "ar": "أختلف باحترام مع الفكرة القائلة إنّ الجدولَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I appreciate the concern, but I would hesitate to describe the situation as {x}.",
+     "ar": "أقدّر هذا القلق، لكنني أتردد في وصف الوضع بأنه {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I would rather {x} than commit to a hasty conclusion.",
+     "ar": "أفضّل أن {x} على أن أتسرّع في الاستنتاج.",
+     "slots": {
+      "x": "verbs"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title_en": "Concession",
+   "title_ar": "التنازل والموازنة",
+   "templates": [
+    {
+     "en": "Although the plan is {x} on paper, it still needs refinement.",
+     "ar": "رغم أن المشروعَ {x} على الورق، ما زال بحاجة إلى صقل.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Despite being {x}, I managed to finish the report on time.",
+     "ar": "رغم أنني {x}، تمكنت من إنهاء التقرير في وقته.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "The matter was, nonetheless, {x}, given the constraints.",
+     "ar": "الأمرُ، مع ذلك، {x}، نظراً للقيود القائمة.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Even though I am {x}, I would rather not discuss it until morning.",
+     "ar": "رغم أنني {x}، أفضّل ألا أناقش الأمر قبل الصباح.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "The offer is attractive; nonetheless, the terms are {x}.",
+     "ar": "العرضُ جذاب؛ ومع ذلك، الشروطُ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Despite the traffic, I still prefer to go {x}.",
+     "ar": "رغم الازدحام، ما زلت أفضّل أن أذهب {x}.",
+     "slots": {
+      "x": "transport"
+     }
+    },
+    {
+     "en": "Although the meeting starts at {x} o'clock, I can arrive earlier if needed.",
+     "ar": "رغم أن الاجتماع يبدأ الساعة {x}، يمكنني الوصول مبكراً إن لزم الأمر.",
+     "slots": {
+      "x": "clock"
+     }
+    },
+    {
+     "en": "Although I would prefer to be at {x}, the work demands my presence here.",
+     "ar": "رغم أنني أفضّل أن أكون في {x}، فإن العمل يستدعي وجودي هنا.",
+     "slots": {
+      "x": "places_def"
+     }
+    },
+    {
+     "en": "Notwithstanding the risks, the investment seems {x}, on balance.",
+     "ar": "رغم المخاطر، الاستثمارُ {x}، على الإجمال.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Although I appreciate the effort, the proposal is, regrettably, {x}.",
+     "ar": "رغم أنني أقدّر الجهد، المقترحُ {x} للأسف.",
+     "slots": {
+      "x": "adjectives"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title_en": "Contrast and qualification",
+   "title_ar": "التباين والتقييد",
+   "templates": [
+    {
+     "en": "The approach is sound in principle; in practice, however, it is {x}.",
+     "ar": "النهجُ سليم من حيث المبدأ، لكنه من الناحية العملية {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Whereas the first option is {x}, the second carries greater risk.",
+     "ar": "في حين أن الخيارَ الأول {x}، فإن الثاني ينطوي على مخاطرة أكبر.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The contract is {x} in some respects and {y} in others.",
+     "ar": "العقدُ {x} من بعض النواحي، و{y} من نواحٍ أخرى.",
+     "slots": {
+      "x": "adjectives",
+      "y": "adjectives"
+     }
+    },
+    {
+     "en": "Your reasoning on {x} is sound in theory, yet it overlooks the practical constraints.",
+     "ar": "منطقُك بشأن {x} سليم من الناحية النظرية، لكنه يغفل القيود العملية.",
+     "slots": {
+      "x": "things_def"
+     }
+    },
+    {
+     "en": "Few would dispute that the work is {x}; the question is how far it extends.",
+     "ar": "قلّ من يجادل في أن العملَ {x}؛ والسؤالُ هو إلى أي مدى يمتد.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "It is not that I am {x}; I am simply overwhelmed by the workload.",
+     "ar": "ليس الأمرُ أنني {x}؛ بل إنني مثقل بحجم العمل.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "The problem is not that the offer is {x}, but that it is incomplete.",
+     "ar": "المشكلةُ ليست أن العرضَ {x}، بل أنه ناقص.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The answer is, in a sense, {x}, yet it raises further questions.",
+     "ar": "الجوابُ، بمعنى من المعاني، {x}، لكنه يثير أسئلة أخرى.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The findings look promising, though the research remains {x}.",
+     "ar": "النتائجُ واعدة، غير أن البحثَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The claim is {x}, but the conclusion does not follow.",
+     "ar": "الادعاءُ {x}، لكن الاستنتاجَ لا يلزم عنه.",
+     "slots": {
+      "x": "adjectives"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title_en": "Inversion",
+   "title_ar": "الانقلاب في ترتيب الجملة",
+   "templates": [
+    {
+     "en": "Rarely do I {x} without first consulting my colleagues.",
+     "ar": "نادراً ما {x} دون أن أستشير زملائي أولاً.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "Only after I {x} did I realize the full extent of the problem.",
+     "ar": "لم أدرك حجم المشكلة كاملاً إلا بعد أن {x}.",
+     "slots": {
+      "x": "past_verbs"
+     }
+    },
+    {
+     "en": "Not until I {x} did I grasp the scale of the challenge.",
+     "ar": "لم أستوعب حجم التحدي إلا حين {x}.",
+     "slots": {
+      "x": "past_verbs"
+     }
+    },
+    {
+     "en": "Under no circumstances should I {x} without legal advice.",
+     "ar": "بأي حال من الأحوال، لا ينبغي أن {x} دون مشورة قانونية.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "Little did I know that the meeting would begin at {x} o'clock.",
+     "ar": "ما كنت أدري أن الاجتماع سيبدأ الساعة {x}.",
+     "slots": {
+      "x": "clock"
+     }
+    },
+    {
+     "en": "Hardly anyone in the room was {x}, least of all me.",
+     "ar": "قلّ من في الغرفة من هو {x}، وأنا أولهم.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "Gone are the days when I used to {x} without thinking.",
+     "ar": "ولّت الأيام التي كنت {x} فيها دون تفكير.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "Not for a moment did I doubt that the matter was {x}.",
+     "ar": "لم أشكّ للحظة في أن الأمرَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Not only is the proposal {x}, but it is also well structured.",
+     "ar": "لا يقتصر الأمر على أن المقترحَ {x}، بل إنه محكم البناء أيضاً.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Only in {x} can I think clearly about the matter.",
+     "ar": "لا أستطيع التفكير في الأمر بوضوح إلا في {x}.",
+     "slots": {
+      "x": "places_def"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title_en": "Advanced conditionals",
+   "title_ar": "الشروط المتقدمة",
+   "templates": [
+    {
+     "en": "Were I to {x} now, I would likely regret it later.",
+     "ar": "إن {x} الآن، سأندم على ذلك لاحقاً.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "Should I {x} the offer, I would insist on clearer terms.",
+     "ar": "إن {x} العرضَ، فسأشترط شروطاً أوضح.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "If the meeting had begun at {x} o'clock, we would have finished by now.",
+     "ar": "لو كان الاجتماع قد بدأ الساعة {x}، لكنا قد انتهينا الآن.",
+     "slots": {
+      "x": "clock"
+     }
+    },
+    {
+     "en": "If I were {x}, I would not hesitate to accept the offer.",
+     "ar": "لو أنني {x} لما ترددتُ في قبول العرض.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "Would that I could {x} the matter without this burden.",
+     "ar": "ليتني أستطيع أن {x} الأمر دون هذا العبء.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "Unless the proposal proves {x}, we shall proceed as planned.",
+     "ar": "ما لم يثبت أن المقترحَ {x}، سنمضي وفق الخطة.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Were the report {x}, we could proceed without delay.",
+     "ar": "لو أن التقرير {x}، لأمكننا المضي دون تأخير.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Should the approach prove {x}, we would revise our strategy.",
+     "ar": "إن ثبت أن النهجَ {x}، فسنعيد النظر في استراتيجيتنا.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "If we had left earlier, we would be arriving at {x} o'clock now.",
+     "ar": "لو كنّا قد غادرنا مبكراً، لكنا نصل الآن الساعة {x}.",
+     "slots": {
+      "x": "clock"
+     }
+    },
+    {
+     "en": "If it were not for {x}, the project would already be finished.",
+     "ar": "لولا {x} لكان المشروع قد انتهى.",
+     "slots": {
+      "x": "things_def"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title_en": "Cleft sentences",
+   "title_ar": "جمل التقسيم والتأكيد",
+   "templates": [
+    {
+     "en": "It is the timing that is {x}.",
+     "ar": "إنّ التوقيتَ هو {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "It was only after I {x} that the truth became clear.",
+     "ar": "لم تتضح الحقيقة إلا بعد أن {x}.",
+     "slots": {
+      "x": "past_verbs"
+     }
+    },
+    {
+     "en": "What I need is {x}, not another explanation.",
+     "ar": "ما أحتاجه هو {x}، لا شرحاً آخر.",
+     "slots": {
+      "x": "things_def"
+     }
+    },
+    {
+     "en": "It is precisely because the matter is {x} that we must proceed carefully.",
+     "ar": "إنما لأن الأمرَ {x} وجب علينا أن نتحرك بحذر.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "It is the scope that is {x}, not the deadline.",
+     "ar": "إنّ النطاقَ هو {x}، لا الموعد النهائي.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "It is in {x} that the answer lies.",
+     "ar": "إنما في {x} يكمن الجواب.",
+     "slots": {
+      "x": "places_def"
+     }
+    },
+    {
+     "en": "It is not the cost but {x} that concerns me.",
+     "ar": "ليست التكلفةُ ما يقلقني، بل {x}.",
+     "slots": {
+      "x": "things_def"
+     }
+    },
+    {
+     "en": "It is the willingness to {x} that distinguishes a skilled negotiator.",
+     "ar": "إن ما يميّز المفاوض الماهر هو الاستعداد لأن {x}.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "It was on {x} that the decision was finally announced.",
+     "ar": "إنما يوم {x} أُعلن القرار أخيراً.",
+     "slots": {
+      "x": "days"
+     }
+    },
+    {
+     "en": "It was at {x} o'clock that the phone finally rang.",
+     "ar": "لم يرنّ الهاتف إلا الساعة {x}.",
+     "slots": {
+      "x": "clock"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title_en": "Emphasis",
+   "title_ar": "التوكيد والتشديد",
+   "templates": [
+    {
+     "en": "I really do {x} the reasoning behind it.",
+     "ar": "أنا {x} المنطقَ الكامن وراءه فعلاً.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "The matter is {x}, and I say that with real conviction.",
+     "ar": "الأمرُ {x}، وأقول ذلك عن قناعة تامة.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Make no mistake: I am {x} about this.",
+     "ar": "لا تخطئ: أنا {x} بشأن هذا الأمر.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "Make no mistake: this is {x}.",
+     "ar": "لا تخطئ: هذا {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Let there be no doubt: the answer is {x}.",
+     "ar": "لا مجال للشك: الجوابُ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "There is absolutely no question that the project is {x}.",
+     "ar": "لا شك إطلاقاً في أن المشروعَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I am {x}, and I will not be persuaded otherwise.",
+     "ar": "أنا {x}، ولن يقنعني غير ذلك.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "Every clause in {x} matters, so read it carefully.",
+     "ar": "كل بند في {x} مهم، فاقرأه بعناية.",
+     "slots": {
+      "x": "things_def"
+     }
+    },
+    {
+     "en": "We are meeting at {x} o'clock, no later and no earlier.",
+     "ar": "سنلتقي الساعة {x}، لا قبل ولا بعد.",
+     "slots": {
+      "x": "clock"
+     }
+    },
+    {
+     "en": "I want to be absolutely clear: the deadline is {x}.",
+     "ar": "أريد أن أكون واضحاً تماماً: الموعد النهائي يوم {x}.",
+     "slots": {
+      "x": "days"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title_en": "Formal argument",
+   "title_ar": "الحجة والاستدلال",
+   "templates": [
+    {
+     "en": "Taken together, these points suggest that the approach is {x}.",
+     "ar": "مجتمعةً، توحي هذه النقاط بأن النهجَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "It follows that the decision is {x}, regardless of other factors.",
+     "ar": "يترتب على ذلك أن القرارَ {x}، بصرف النظر عن العوامل الأخرى.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "A stronger case could be made that the proposal is {x}.",
+     "ar": "يمكن تقديم حجة أقوى على أن المقترحَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The argument rests on the assumption that the price is {x}.",
+     "ar": "تقوم الحجة على افتراض أن السعرَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The conclusion, therefore, is {x}, given the premises.",
+     "ar": "الاستنتاجُ، إذن، {x}، بالنظر إلى المقدمات.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Given these premises, one can reasonably infer that the approach is {x}.",
+     "ar": "وبالنظر إلى هذه المقدمات، يمكن الاستدلال بوجاهة على أن النهجَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The objection stands, since the reasoning is {x}.",
+     "ar": "يصمد الاعتراض، إذ الاستدلالُ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Assuming the method is {x}, the conclusion follows.",
+     "ar": "بافتراض أن المنهجَ {x}، فإن الاستنتاجَ يترتب عليه.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Whether this is {x} or not depends on how we define the term.",
+     "ar": "هل هذا {x} أم لا، يتوقف على تعريفنا للمصطلح.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Nothing in the argument suggests that the claim is {x}.",
+     "ar": "لا شيء في الحجة يوحي بأن الادعاءَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title_en": "Cause and consequence",
+   "title_ar": "السبب والنتيجة",
+   "templates": [
+    {
+     "en": "This has led me to {x}.",
+     "ar": "أدّى ذلك بي إلى أن {x}.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "The delay caused by {x} has had a significant impact.",
+     "ar": "التأخيرُ الناجم عن {x} له أثر كبير.",
+     "slots": {
+      "x": "things_def"
+     }
+    },
+    {
+     "en": "Consequently, the situation is {x}, and we must plan accordingly.",
+     "ar": "وبناءً عليه، الوضعُ {x}، ولا بد أن نخطط وفقاً لذلك.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The weather is {x}, which explains the cancellations.",
+     "ar": "الطقسُ {x}، وهذا ما يفسّر الإلغاءات.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The price, which is {x}, deters many buyers.",
+     "ar": "السعرُ، وهو {x}، يثني كثيرين عن الشراء.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "We missed the train, which meant we arrived at {x} o'clock.",
+     "ar": "فاتنا القطار، مما يعني أننا وصلنا الساعة {x}.",
+     "slots": {
+      "x": "clock"
+     }
+    },
+    {
+     "en": "As a consequence of the strike, the event was rescheduled for {x}.",
+     "ar": "ونتيجة للإضراب، أُعيدت جدولة الفعالية ليوم {x}.",
+     "slots": {
+      "x": "days"
+     }
+    },
+    {
+     "en": "Given the circumstances, I have no choice but to {x}.",
+     "ar": "نظراً للظروف، لا خيار أمامي سوى أن {x}.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "The traffic jam near {x} has delayed the shipment.",
+     "ar": "أدى الازدحام المروري بالقرب من {x} إلى تأخير الشحنة.",
+     "slots": {
+      "x": "places_def"
+     }
+    },
+    {
+     "en": "The impact of this policy is {x}, and it will be felt for years.",
+     "ar": "الأثرُ المترتب على هذه السياسة {x}، وسيُشعر به لسنوات.",
+     "slots": {
+      "x": "adjectives"
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title_en": "Subtle opinions",
+   "title_ar": "الآراء الدقيقة",
+   "templates": [
+    {
+     "en": "In my view, the proposal is {x}, though it has its merits.",
+     "ar": "في رأيي، المقترحُ {x}، وإن كان له محاسنه.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "On reflection, I am {x} with the outcome, though not thrilled.",
+     "ar": "بعد التأمل، أنا {x} بالنتيجة، وإن لم أكن متحمساً لها.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "I would call the design {x}, which is a generous way of putting it.",
+     "ar": "أصف التصميمَ بأنه {x}، وهذا تعبير لطيف.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The approach is, to my mind, {x}, but I reserve judgement.",
+     "ar": "النهجُ في نظري {x}، لكنني أتحفظ في الحكم.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "If I am candid, the project is {x}.",
+     "ar": "إن كنتُ صريحاً، فالمشروعُ {x} في نظري.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "My honest impression is that the decision was {x}.",
+     "ar": "انطباعي الصادق أن القرارَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "To my mind, the reasoning is {x}, though not entirely persuasive.",
+     "ar": "في نظري، الاستدلالُ {x}، وإن لم يكن مقنعاً تماماً.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "On balance, the option is {x}.",
+     "ar": "بعد الموازنة، الخيارُ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I suspect, without wishing to sound cynical, that the timing is {x}.",
+     "ar": "أظنّ، دون أن أبدو متشككاً، أن التوقيتَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "It strikes me that the text is {x}.",
+     "ar": "يخطر لي أن النصَّ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title_en": "Abstract ideas",
+   "title_ar": "أفكار مجردة",
+   "templates": [
+    {
+     "en": "Progress is rarely {x}; it is usually gradual.",
+     "ar": "التقدمُ نادراً ما هو {x}، بل هو عادةً تدريجي.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Change is {x}, but it rarely comes without cost.",
+     "ar": "التغيّرُ {x}، لكنه نادراً ما يأتي دون ثمن.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The standard is {x} only insofar as it is recognized.",
+     "ar": "المعيارُ {x} بقدر ما يُعترف به.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The concept of fairness is ultimately {x}, and open to interpretation.",
+     "ar": "مفهومُ العدالة {x} في نهاية المطاف، ومفتوح للتأويل.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Ambition is {x} when tempered by humility.",
+     "ar": "الطموحُ {x} حين يقترن بالتواضع.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Patience is {x}, though rarely rewarded in the short term.",
+     "ar": "الصبرُ {x}، وإن كان نادراً ما يُكافأ على المدى القصير.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Respect is {x} to earn and {y} to lose.",
+     "ar": "الاحترامُ {x} كسبُه، و{y} فقدانُه.",
+     "slots": {
+      "x": "adjectives",
+      "y": "adjectives"
+     }
+    },
+    {
+     "en": "The question of identity is {x}, and it resists easy answers.",
+     "ar": "سؤال الهوية {x}، ويقاوم الإجابات السهلة.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Nostalgia is, in essence, {x}.",
+     "ar": "الحنينُ {x} في جوهره.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The principle is {x} only when applied.",
+     "ar": "المبدأُ {x} حين يُطبَّق.",
+     "slots": {
+      "x": "adjectives"
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title_en": "Judgement and value",
+   "title_ar": "الحكم والقيمة",
+   "templates": [
+    {
+     "en": "I would argue that the decision was {x}, even if the outcome was not.",
+     "ar": "أرى أن القرارَ {x}، وإن لم تكن النتيجةُ كذلك.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Admittedly, the course of action is {x}, but it was defensible at the time.",
+     "ar": "لا بد من الاعتراف بأن المسارَ {x}، لكنه كان مسوّغاً في حينه.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The plan as a whole is {x}, though its implementation is not.",
+     "ar": "المشروعُ في مجمله {x}، وإن لم يكن تنفيذُه كذلك.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Boldness is {x} in a crisis.",
+     "ar": "الإقدامُ {x} في الأزمات.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Expertise is {x}, but it is not the same as wisdom.",
+     "ar": "الاختصاصُ {x}، لكنه ليس الحكمة نفسها.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Respect for others is {x}, and it is earned, not demanded.",
+     "ar": "الاحترامُ للآخرين {x}، ويُكتسب ولا يُطلب.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The case for transparency is {x}, but its cost should not be underestimated.",
+     "ar": "الدفاعُ عن الشفافية {x}، لكن ثمنه لا ينبغي أن يُستهان به.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Few would deny that the principle is {x}.",
+     "ar": "قلّ من ينكر أن المبدأَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Fairness is {x} to define but {y} to ignore.",
+     "ar": "العدلُ {x} تعريفُه، و{y} تجاهلُه.",
+     "slots": {
+      "x": "adjectives",
+      "y": "adjectives"
+     }
+    },
+    {
+     "en": "Honesty is {x}, even when it is inconvenient.",
+     "ar": "الصدقُ {x}، حتى حين يكون غير مريح.",
+     "slots": {
+      "x": "adjectives"
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title_en": "Negotiation and proposals",
+   "title_ar": "التفاوض والمقترحات",
+   "templates": [
+    {
+     "en": "Before I {x}, I would like to clarify the scope.",
+     "ar": "قبل أن {x}، أودّ أن أوضح نطاق الأمر.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "I am prepared to {x} on the timeline, provided the budget remains fixed.",
+     "ar": "أنا مستعد لأن {x} بشأن الجدول الزمني، بشرط ألا تتغيّر الميزانية.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "The proposal is {x} in its current form, and I would ask you to revise it.",
+     "ar": "المقترحُ {x} بصيغته الحالية، وأطلب منك مراجعته.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Our position is {x}, and I see little room for compromise.",
+     "ar": "موقفُنا {x}، ولا أرى مجالاً كبيراً للتنازل.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I hope the terms are {x} for both sides.",
+     "ar": "آمل أن الشروطَ {x} للطرفين.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "We can proceed once {x} has been reviewed.",
+     "ar": "يمكننا المضي بعد مراجعة {x}.",
+     "slots": {
+      "x": "things_def"
+     }
+    },
+    {
+     "en": "I would be grateful if you could confirm {x} by Friday.",
+     "ar": "سأكون ممتناً لو أكّدتَ {x} بحلول يوم الجمعة.",
+     "slots": {
+      "x": "things_def"
+     }
+    },
+    {
+     "en": "Kindly note that the offer is {x} until the end of the month.",
+     "ar": "يرجى ملاحظة أن العرضَ {x} حتى نهاية الشهر.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "We would welcome a discussion on the matter {x}.",
+     "ar": "سنرحّب بنقاش حول الموضوع {x}.",
+     "slots": {
+      "x": "time"
+     }
+    },
+    {
+     "en": "I am happy to {x} the revised proposal once the figures are verified.",
+     "ar": "أنا مستعد لأن {x} المقترحَ المعدّل بمجرد التحقق من الأرقام.",
+     "slots": {
+      "x": "verbs"
+     }
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title_en": "Deadlines and commitments",
+   "title_ar": "المواعيد والالتزامات",
+   "templates": [
+    {
+     "en": "We are committed to delivering the report by {x}.",
+     "ar": "نحن ملتزمون بتسليم التقرير بحلول يوم {x}.",
+     "slots": {
+      "x": "days"
+     }
+    },
+    {
+     "en": "The deadline falls on {x}, and we are on track to meet it.",
+     "ar": "يقع الموعد النهائي يوم {x}، ونحن في طريقنا إلى الوفاء به.",
+     "slots": {
+      "x": "days"
+     }
+    },
+    {
+     "en": "I apologize for the delay, which was due to {x}.",
+     "ar": "أعتذر عن التأخير الذي حدث بسبب {x}.",
+     "slots": {
+      "x": "things_def"
+     }
+    },
+    {
+     "en": "I will {x} the matter with the team and revert by {y}.",
+     "ar": "سوف {x} الأمر مع الفريق وأعود إليك يوم {y}.",
+     "slots": {
+      "x": "verbs",
+      "y": "days"
+     }
+    },
+    {
+     "en": "Evaluation is {x}, but it should be constructive.",
+     "ar": "التقييمُ {x}، لكن ينبغي أن يكون بنّاءً.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The team is {x} for the new deadline.",
+     "ar": "الفريقُ {x} للوفاء بالموعد الجديد.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Our commitment is {x}, and we intend to honor it.",
+     "ar": "التزامُنا {x}، ونعتزم الوفاء به.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I finished {x} and noticed several inconsistencies.",
+     "ar": "أنهيت {x} ولاحظت عدة تناقضات.",
+     "slots": {
+      "x": "things_def"
+     }
+    },
+    {
+     "en": "The schedule will be reviewed on {x}.",
+     "ar": "سيُراجَع الجدول يوم {x}.",
+     "slots": {
+      "x": "days"
+     }
+    },
+    {
+     "en": "The call begins at {x} o'clock; please be punctual.",
+     "ar": "تبدأ المكالمة الساعة {x}، يرجى الالتزام بالوقت.",
+     "slots": {
+      "x": "clock"
+     }
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title_en": "Research and evidence",
+   "title_ar": "البحث والأدلة",
+   "templates": [
+    {
+     "en": "The findings suggest that the claim is {x}, though further testing is required.",
+     "ar": "توحي النتائج بأن الادعاءَ {x}، غير أن المزيد من الاختبار ضروري.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Further research is needed before we can describe the matter as {x}.",
+     "ar": "نحتاج إلى مزيد من البحث قبل أن نصف الأمر بأنه {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The evidence is therefore {x}, and should be treated with caution.",
+     "ar": "الدليلُ، إذن، {x}، وينبغي التعامل معه بحذر.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "This model accounts for the data, but in several respects it is {x}.",
+     "ar": "يفسّر هذا النموذجُ البيانات، لكنه من عدة نواحٍ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The methodology is {x}, and the authors acknowledge as much.",
+     "ar": "المنهجُ {x}، ويُقرّ المؤلفون بذلك.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "A correlation of this kind is {x}, but it does not establish causation.",
+     "ar": "الارتباطُ من هذا النوع {x}، لكنه لا يثبت السببية.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The literature on this topic is {x}, which is why caution is warranted.",
+     "ar": "الأدبُ المتعلق بهذا الموضوع {x}، ولهذا يلزم الحذر.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "To conclude that the effect is universal from a single study is {x}.",
+     "ar": "الاستنتاجُ بأن الأثر عام انطلاقاً من دراسة واحدة {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Peer review is {x}, though imperfect.",
+     "ar": "التحكيمُ العلمي {x}، وإن كان غير كامل.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "This interpretation of the text is {x}, though not the only one.",
+     "ar": "هذا التأويلُ للنص {x}، وإن لم يكن الوحيد.",
+     "slots": {
+      "x": "adjectives"
+     }
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title_en": "Limitations and claims",
+   "title_ar": "القيود والادعاءات",
+   "templates": [
+    {
+     "en": "One could argue that the explanation is {x}, though it is not the most parsimonious.",
+     "ar": "يمكن القول إن التفسيرَ {x}، وإن لم يكن الأبسط.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The model is {x} for short-term forecasts but unreliable beyond that.",
+     "ar": "النموذجُ {x} في التنبؤ قصير الأجل، لكنه غير موثوق بعد ذلك.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Until the findings are replicated, the claim is {x}.",
+     "ar": "إلى أن تُكرَّر النتائجُ، الادعاءُ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The evidence for the mechanism is {x}, and the authors acknowledge this openly.",
+     "ar": "الدليلُ على الآلية {x}، ويُقرّ المؤلفون بذلك صراحةً.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "A causal claim of this kind is {x}, as the design cannot rule out confounders.",
+     "ar": "الادعاءُ السببي من هذا النوع {x}، إذ لا يستبعد التصميمُ العواملَ المربكة.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "We cannot rule out the possibility that the matter is {x}.",
+     "ar": "لا يمكننا استبعاد أن الأمرَ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The proposed framework is {x}, but it has yet to be tested directly.",
+     "ar": "الإطارُ المقترح {x}، لكنه لم يُختبر مباشرة بعد.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "In its current form, the position is {x} and deserves refinement.",
+     "ar": "الموقفُ في صيغته الحالية {x}، ويستحق صقلاً.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "The effect size is {x}, though hardly negligible.",
+     "ar": "حجمُ الأثر {x}، وإن كان بالكاد يُهمَل.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Assuming the principle is {x}, the prediction follows.",
+     "ar": "بافتراض أن المبدأَ {x}، فإن التنبؤ يترتب عليه.",
+     "slots": {
+      "x": "adjectives"
+     }
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title_en": "Idioms",
+   "title_ar": "تعابير اصطلاحية",
+   "templates": [
+    {
+     "en": "Let's cut to the chase: the matter is {x}.",
+     "ar": "فلنختصر الحديث: الأمرُ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I'm not going to beat around the bush: I am {x} about this.",
+     "ar": "لن ألفّ وأدور حول الموضوع: أنا {x} بشأنه.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "Playing devil's advocate for a moment, the proposal is {x}.",
+     "ar": "لأتقمّص دور محامي الشيطان لحظة، المقترحُ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "I think it is time to bite the bullet and then {x}.",
+     "ar": "أظن أن الوقت قد حان لأن أعضّ على الرصاصة، ثم {x}.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "I will go the extra mile and personally {x} the matter.",
+     "ar": "سأبذل جهداً إضافياً، ثم {x} الأمر بنفسي.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "To cut a long story short, the answer is {x}.",
+     "ar": "باختصار، الجوابُ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "We got the ball rolling at {x} o'clock.",
+     "ar": "حرّكنا الأمور الساعة {x}.",
+     "slots": {
+      "x": "clock"
+     }
+    },
+    {
+     "en": "Let us keep this on track and meet on {x} to review the draft.",
+     "ar": "فلنُبقِ الأمرَ على السكة الصحيحة، ونلتقِ يوم {x} لمراجعة المسودة.",
+     "slots": {
+      "x": "days"
+     }
+    },
+    {
+     "en": "There is no need to reinvent the wheel: the solution is {x}.",
+     "ar": "لا داعي لإعادة اختراع العجلة: الحلُّ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Without getting into the details, the approach is {x}.",
+     "ar": "دون الخوض في التفاصيل، النهجُ {x}.",
+     "slots": {
+      "x": "adjectives"
+     }
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title_en": "Reflection",
+   "title_ar": "التأمل والمراجعة",
+   "templates": [
+    {
+     "en": "I finished {x} twice before I was satisfied with it.",
+     "ar": "أنهيت {x} مرتين قبل أن أرضى عنه.",
+     "slots": {
+      "x": "things_def"
+     }
+    },
+    {
+     "en": "Looking back, I am {x} about how the matter unfolded.",
+     "ar": "بالنظر إلى الوراء، أنا {x} من طريقة سير الأمر.",
+     "slots": {
+      "x": "feelings"
+     }
+    },
+    {
+     "en": "The meeting, which began at {x} o'clock, ended in confusion.",
+     "ar": "الاجتماع الذي بدأ الساعة {x} انتهى في جو من الارتباك.",
+     "slots": {
+      "x": "clock"
+     }
+    },
+    {
+     "en": "We spent the afternoon in {x}, reflecting on what had gone wrong.",
+     "ar": "قضينا بعد الظهر في {x} نتأمل ما جرى خطأ.",
+     "slots": {
+      "x": "places_def"
+     }
+    },
+    {
+     "en": "On reflection, the trip to {x} was more instructive than I had expected.",
+     "ar": "بعد التأمل، كانت الرحلة إلى {x} أكثر إفادة مما توقعت.",
+     "slots": {
+      "x": "places_def"
+     }
+    },
+    {
+     "en": "The conversation ended at {x} o'clock, and I was {y}.",
+     "ar": "انتهت المحادثة الساعة {x} وأنا {y}.",
+     "slots": {
+      "x": "clock",
+      "y": "feelings"
+     }
+    },
+    {
+     "en": "I still remember the {x} coat I wore that day.",
+     "ar": "ما زلت أتذكر المعطف {x} الذي ارتديته ذلك اليوم.",
+     "slots": {
+      "x": "colors"
+     }
+    },
+    {
+     "en": "Reflecting on it now, the matter is {x} in hindsight.",
+     "ar": "حين أتأمل فيه الآن، الأمرُ {x} بأثر رجعي.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Since I started practicing {x}, I have grown more patient.",
+     "ar": "منذ أن بدأتُ أمارس {x}، صرتُ أكثر صبراً.",
+     "slots": {
+      "x": "sports"
+     }
+    },
+    {
+     "en": "I started learning {x} late, and I still wish I had started sooner.",
+     "ar": "بدأتُ تعلّم {x} متأخراً، وما زلت أتمنى لو بدأت أبكر.",
+     "slots": {
+      "x": "languages"
+     }
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title_en": "Summing up",
+   "title_ar": "الخلاصة والختام",
+   "templates": [
+    {
+     "en": "In conclusion, the matter is {x}, and I see no reason to revisit it.",
+     "ar": "خلاصة القول أن الأمرَ {x}، ولا أرى سبباً لإعادة النظر فيه.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "To sum up, the approach is {x}, though it can be refined.",
+     "ar": "باختصار، النهجُ {x}، وإن كان يمكن صقله.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Ultimately, I would rather {x} than let the matter drift.",
+     "ar": "في نهاية المطاف، أفضّل أن {x} على أن أترك الأمر يتراخى.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "All things considered, the proposal is {x}, and I would support it.",
+     "ar": "بعد النظر في كل الاعتبارات، المقترحُ {x}، وسأؤيده.",
+     "slots": {
+      "x": "adjectives"
+     }
+    },
+    {
+     "en": "Let us revisit this matter {x}, once the data is in.",
+     "ar": "فلنعد إلى هذا الأمر {x}، حين تصل البيانات.",
+     "slots": {
+      "x": "time"
+     }
+    },
+    {
+     "en": "The final decision will be announced on {x}.",
+     "ar": "سيُعلن القرار النهائي يوم {x}.",
+     "slots": {
+      "x": "days"
+     }
+    },
+    {
+     "en": "The results will be presented at {x} o'clock.",
+     "ar": "ستُعرض النتائج الساعة {x}.",
+     "slots": {
+      "x": "clock"
+     }
+    },
+    {
+     "en": "Our final position on {x} remains unchanged.",
+     "ar": "موقفنا النهائي بشأن {x} لم يتغير.",
+     "slots": {
+      "x": "things_def"
+     }
+    },
+    {
+     "en": "I will not {x} without a fuller explanation.",
+     "ar": "لن {x} دون تفسير أوفى.",
+     "slots": {
+      "x": "verbs"
+     }
+    },
+    {
+     "en": "Above all, I believe the matter is {x}, and that is what counts.",
+     "ar": "قبل كل شيء، أعتقد أن الأمرَ {x}، وهذا ما يهم.",
+     "slots": {
+      "x": "adjectives"
+     }
+    }
+   ]
+  }
+ ]
+}

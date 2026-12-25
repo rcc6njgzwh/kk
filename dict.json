@@ -1,0 +1,106 @@
+{
+  "things": {"label_en": "Things", "label_ar": "أشياء", "use": "Plain singular nouns. Work after إلى / عن / من / مع. Indefinite (no ال).", "words": [
+    ["phone", "هاتف", "A1"], ["key", "مفتاح", "A1"], ["bag", "حقيبة", "A1"], ["book", "كتاب", "A1"], ["pen", "قلم", "A1"],
+    ["car", "سيارة", "A1"], ["ticket", "تذكرة", "A1"], ["map", "خريطة", "A1"], ["umbrella", "مظلة", "A1"], ["wallet", "محفظة", "A1"],
+    ["laptop", "حاسوب محمول", "A2"], ["charger", "شاحن", "A2"], ["receipt", "إيصال", "A2"], ["password", "كلمة مرور", "A2"],
+    ["passport", "جواز سفر", "A2"], ["appointment", "موعد", "A2"], ["reservation", "حجز", "A2"], ["insurance", "تأمين", "B1"],
+    ["refund", "استرداد", "B1"], ["warranty", "ضمان", "B1"], ["invitation", "دعوة", "B1"], ["budget", "ميزانية", "B1"],
+    ["prescription", "وصفة طبية", "B1"], ["contract", "عقد", "B2"], ["deadline", "موعد نهائي", "B2"], ["complaint", "شكوى", "B2"],
+    ["signature", "توقيع", "B2"], ["mortgage", "رهن عقاري", "C1"], ["proposal", "مقترح", "C1"]
+  ]},
+  "things_def": {"label_en": "Specific things", "label_ar": "أشياء محددة", "use": "Definite nouns (with ال). Work after عن / أين / كم سعر / هذا.", "words": [
+    ["the book", "الكتاب", "A1"], ["the bill", "الفاتورة", "A1"], ["the menu", "القائمة", "A1"], ["the bathroom", "الحمام", "A1"],
+    ["the elevator", "المصعد", "A1"], ["the exit", "المخرج", "A1"], ["the price", "السعر", "A1"], ["the room", "الغرفة", "A1"],
+    ["the receipt", "الإيصال", "A2"], ["the bus stop", "محطة الحافلة", "A2"], ["the form", "الاستمارة", "B1"],
+    ["the schedule", "الجدول الزمني", "B1"], ["the instructions", "التعليمات", "B1"], ["the invoice", "الفاتورة المفصلة", "B1"],
+    ["the contract", "العقد", "B2"], ["the terms", "الشروط", "B2"], ["the warranty", "الضمان", "B1"]
+  ]},
+  "places_def": {"label_en": "Places", "label_ar": "أماكن", "use": "Definite place nouns. Work after إلى / في / عن / أين.", "words": [
+    ["the hotel", "الفندق", "A1"], ["the bank", "البنك", "A1"], ["the pharmacy", "الصيدلية", "A1"], ["the airport", "المطار", "A1"],
+    ["the station", "المحطة", "A1"], ["the market", "السوق", "A1"], ["the school", "المدرسة", "A1"], ["the hospital", "المستشفى", "A1"],
+    ["the restaurant", "المطعم", "A1"], ["the library", "المكتبة", "A1"], ["the post office", "مكتب البريد", "A2"],
+    ["the gym", "الصالة الرياضية", "A2"], ["the police station", "مركز الشرطة", "A2"], ["the city center", "وسط المدينة", "A2"],
+    ["the parking lot", "موقف السيارات", "A2"], ["the embassy", "السفارة", "B1"], ["the government office", "الدائرة الحكومية", "B1"],
+    ["the conference hall", "قاعة المؤتمرات", "B2"], ["the courthouse", "المحكمة", "B2"], ["the headquarters", "المقر الرئيسي", "B2"]
+  ]},
+  "food": {"label_en": "Food and drinks", "label_ar": "أكل وشرب", "use": "Plain nouns. Work after أريد / من / عن.", "words": [
+    ["coffee", "قهوة", "A1"], ["tea", "شاي", "A1"], ["water", "ماء", "A1"], ["bread", "خبز", "A1"], ["rice", "أرز", "A1"],
+    ["chicken", "دجاج", "A1"], ["fish", "سمك", "A1"], ["salad", "سلطة", "A1"], ["juice", "عصير", "A1"], ["milk", "حليب", "A1"],
+    ["soup", "شوربة", "A2"], ["dessert", "حلوى", "A2"], ["sandwich", "ساندويتش", "A2"], ["cheese", "جبن", "A2"],
+    ["vegetables", "خضروات", "A2"], ["fruit", "فاكهة", "A2"], ["pizza", "بيتزا", "A2"], ["dates", "تمر", "A2"]
+  ]},
+  "people": {"label_en": "People (family and friends)", "label_ar": "أشخاص", "use": "Plain nouns. Work after مع / عن / لدي.", "words": [
+    ["friend", "صديق", "A1"], ["brother", "أخ", "A1"], ["sister", "أخت", "A1"], ["mother", "أم", "A1"], ["father", "أب", "A1"],
+    ["neighbor", "جار", "A1"], ["colleague", "زميل", "A2"], ["customer", "زبون", "A2"], ["cousin", "قريب", "B1"],
+    ["boss", "رئيس", "B1"], ["client", "عميل", "B1"], ["partner", "شريك", "B2"]
+  ]},
+  "jobs": {"label_en": "Jobs", "label_ar": "مهن", "use": "Nominative singular. Work after أنا / هو.", "words": [
+    ["teacher", "معلم", "A1"], ["doctor", "طبيب", "A1"], ["engineer", "مهندس", "A1"], ["nurse", "ممرض", "A1"],
+    ["driver", "سائق", "A1"], ["student", "طالب", "A1"], ["cook", "طباخ", "A2"], ["pharmacist", "صيدلي", "A2"],
+    ["accountant", "محاسب", "B1"], ["lawyer", "محامٍ", "B1"], ["architect", "مهندس معماري", "B1"], ["pilot", "طيار", "B1"],
+    ["designer", "مصمم", "B1"], ["journalist", "صحفي", "B2"], ["translator", "مترجم", "B1"], ["scientist", "عالم", "B2"]
+  ]},
+  "feelings": {"label_en": "Feelings", "label_ar": "مشاعر", "use": "Masculine nominative adjectives. Work after أنا.", "words": [
+    ["happy", "سعيد", "A1"], ["sad", "حزين", "A1"], ["tired", "متعب", "A1"], ["hungry", "جائع", "A1"], ["thirsty", "عطشان", "A1"],
+    ["busy", "مشغول", "A1"], ["late", "متأخر", "A1"], ["sick", "مريض", "A1"], ["excited", "متحمس", "A2"], ["nervous", "متوتر", "A2"],
+    ["calm", "هادئ", "A2"], ["bored", "ملول", "A2"], ["worried", "قلقان", "A2"], ["angry", "غاضب", "B1"], ["confident", "واثق", "B1"],
+    ["embarrassed", "محرج", "B1"], ["relieved", "مرتاح", "B1"], ["grateful", "ممتن", "B2"], ["disappointed", "محبط", "B2"]
+  ]},
+  "verbs": {"label_en": "Actions (I can / I want to)", "label_ar": "أفعال", "use": "First person singular present (أ...). Work after أريد أن / أستطيع أن / أحب أن.", "words": [
+    ["go", "أذهب", "A1"], ["eat", "آكل", "A1"], ["drink", "أشرب", "A1"], ["sleep", "أنام", "A1"], ["read", "أقرأ", "A1"],
+    ["write", "أكتب", "A1"], ["speak", "أتكلم", "A1"], ["listen", "أستمع", "A1"], ["buy", "أشتري", "A1"], ["open", "أفتح", "A1"],
+    ["close", "أغلق", "A1"], ["wait", "أنتظر", "A1"], ["help", "أساعد", "A1"], ["call", "أتصل", "A1"], ["visit", "أزور", "A2"],
+    ["learn", "أتعلم", "A2"], ["understand", "أفهم", "A2"], ["cook", "أطبخ", "A2"], ["travel", "أسافر", "A2"], ["rent", "أستأجر", "A2"],
+    ["book", "أحجز", "A2"], ["cancel", "ألغي", "A2"], ["check", "أتحقق", "B1"], ["explain", "أشرح", "B1"], ["apply", "أتقدم", "B1"],
+    ["negotiate", "أتفاوض", "B2"], ["improve", "أحسّن", "B2"], ["complain", "أشتكي", "B2"], ["convince", "أقنع", "B2"],
+    ["postpone", "أؤجل", "B2"], ["recommend", "أوصي", "C1"]
+  ]},
+  "past_verbs": {"label_en": "Past actions", "label_ar": "أفعال ماضية", "use": "First person singular past. Work after أنا.", "words": [
+    ["went", "ذهبت", "A1"], ["ate", "أكلت", "A1"], ["slept", "نمت", "A1"], ["saw", "رأيت", "A1"], ["called", "اتصلت", "A1"],
+    ["bought", "اشتريت", "A1"], ["wrote", "كتبت", "A1"], ["arrived", "وصلت", "A2"], ["waited", "انتظرت", "A2"],
+    ["finished", "أنهيت", "A2"], ["forgot", "نسيت", "A2"], ["lost", "فقدت", "A2"], ["visited", "زرت", "A2"],
+    ["learned", "تعلمت", "B1"], ["missed", "فاتتني", "B1"], ["solved", "حللت", "B2"]
+  ]},
+  "adjectives": {"label_en": "Describing words", "label_ar": "صفات", "use": "Masculine nominative adjectives. Work after الموضوع / الطقس.", "words": [
+    ["hot", "حار", "A1"], ["cold", "بارد", "A1"], ["nice", "جميل", "A1"], ["good", "جيد", "A1"], ["bad", "سيئ", "A1"],
+    ["easy", "سهل", "A1"], ["difficult", "صعب", "A1"], ["expensive", "غالٍ", "A1"], ["cheap", "رخيص", "A1"], ["fast", "سريع", "A2"],
+    ["slow", "بطيء", "A2"], ["safe", "آمن", "A2"], ["important", "مهم", "A2"], ["necessary", "ضروري", "A2"], ["possible", "ممكن", "A2"],
+    ["available", "متاح", "A2"], ["popular", "شائع", "B1"], ["interesting", "مثير للاهتمام", "B1"], ["reasonable", "معقول", "B1"],
+    ["relevant", "ذو صلة", "B2"], ["ambiguous", "غامض", "B2"], ["crucial", "حاسم", "B2"], ["inevitable", "حتمي", "C1"]
+  ]},
+  "colors": {"label_en": "Colors", "label_ar": "ألوان", "use": "Definite masculine adjectives. Work after اللون.", "words": [
+    ["red", "الأحمر", "A1"], ["blue", "الأزرق", "A1"], ["green", "الأخضر", "A1"], ["yellow", "الأصفر", "A1"], ["black", "الأسود", "A1"],
+    ["white", "الأبيض", "A1"], ["brown", "البني", "A1"], ["gray", "الرمادي", "A2"], ["pink", "الوردي", "A2"], ["orange", "البرتقالي", "A2"], ["purple", "البنفسجي", "A2"]
+  ]},
+  "sports": {"label_en": "Sports", "label_ar": "رياضات", "use": "Definite nouns. Work after أمارس.", "words": [
+    ["football", "كرة القدم", "A1"], ["basketball", "كرة السلة", "A1"], ["swimming", "السباحة", "A1"], ["running", "الجري", "A1"],
+    ["tennis", "التنس", "A2"], ["volleyball", "الكرة الطائرة", "A2"], ["chess", "الشطرنج", "A2"], ["cycling", "ركوب الدراجات", "A2"],
+    ["golf", "الغولف", "B1"], ["boxing", "الملاكمة", "B1"]
+  ]},
+  "languages": {"label_en": "Languages", "label_ar": "لغات", "use": "Definite nouns. Work after أتكلم.", "words": [
+    ["English", "الإنجليزية", "A1"], ["Arabic", "العربية", "A1"], ["French", "الفرنسية", "A2"], ["Spanish", "الإسبانية", "A2"],
+    ["Italian", "الإيطالية", "B1"], ["German", "الألمانية", "B1"], ["Chinese", "الصينية", "B1"], ["Turkish", "التركية", "B2"],
+    ["Japanese", "اليابانية", "B2"], ["Korean", "الكورية", "B2"]
+  ]},
+  "transport": {"label_en": "Ways to travel", "label_ar": "وسائل التنقل", "use": "Full phrases including ب or مشياً. Work after أذهب.", "words": [
+    ["by car", "بالسيارة", "A1"], ["by bus", "بالحافلة", "A1"], ["by train", "بالقطار", "A1"], ["by plane", "بالطائرة", "A1"],
+    ["on foot", "مشياً", "A1"], ["by taxi", "بسيارة أجرة", "A2"], ["by bike", "بالدراجة", "A2"], ["by metro", "بالمترو", "A2"],
+    ["by ship", "بالسفينة", "B1"]
+  ]},
+  "clock": {"label_en": "Hours", "label_ar": "ساعات", "use": "Feminine ordinal for the hour. Work after الساعة.", "words": [
+    ["one", "الواحدة", "A1"], ["two", "الثانية", "A1"], ["three", "الثالثة", "A1"], ["four", "الرابعة", "A1"], ["five", "الخامسة", "A1"],
+    ["six", "السادسة", "A1"], ["seven", "السابعة", "A1"], ["eight", "الثامنة", "A1"], ["nine", "التاسعة", "A1"], ["ten", "العاشرة", "A1"],
+    ["eleven", "الحادية عشرة", "A1"], ["twelve", "الثانية عشرة", "A1"]
+  ]},
+  "days": {"label_en": "Days", "label_ar": "أيام", "use": "Definite day names. Work after يوم.", "words": [
+    ["Sunday", "الأحد", "A1"], ["Monday", "الاثنين", "A1"], ["Tuesday", "الثلاثاء", "A1"], ["Wednesday", "الأربعاء", "A1"],
+    ["Thursday", "الخميس", "A1"], ["Friday", "الجمعة", "A1"], ["Saturday", "السبت", "A1"]
+  ]},
+  "time": {"label_en": "Time words", "label_ar": "كلمات الوقت", "use": "Adverbs of time. Work as a standalone slot at the end of a sentence.", "words": [
+    ["tomorrow", "غداً", "A1"], ["today", "اليوم", "A1"], ["yesterday", "أمس", "A1"], ["now", "الآن", "A1"], ["tonight", "الليلة", "A1"],
+    ["soon", "قريباً", "A2"], ["later", "لاحقاً", "A2"], ["every day", "كل يوم", "A1"], ["this morning", "هذا الصباح", "A1"],
+    ["this evening", "هذا المساء", "A1"], ["next week", "الأسبوع القادم", "A2"], ["last week", "الأسبوع الماضي", "A2"],
+    ["next month", "الشهر القادم", "A2"], ["last year", "العام الماضي", "A2"], ["in an hour", "بعد ساعة", "A2"],
+    ["on the weekend", "في عطلة نهاية الأسبوع", "A2"], ["in two weeks", "بعد أسبوعين", "B1"], ["in the long run", "على المدى الطويل", "C1"]
+  ]}
+}

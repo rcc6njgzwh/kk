@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>1000 قالب إنجليزي</title>
+<meta name="claude:search" content="Arabic-English sentence template course with 1000 templates across 100 lessons, levels A1 to C1. Each template shows its Arabic translation and word bank of suitable words that fill its slots. Click a word to build the sentence in English and Arabic.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f4ef;
+  --surface: #ffffff;
+  --surface-2: #efece4;
+  --fg: #1d1b16;
+  --muted: #6b675c;
+  --line: #dcd7cb;
+  --accent: #2f5d50;
+  --accent-ink: #ffffff;
+  --accent-soft: #dcebe5;
+  --en: #1d1b16;
+  --ar: #3a3f63;
+  --chip-hover: #e7e2d6;
+  --warn: #8a5a12;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgba(30,28,20,.06), 0 6px 18px rgba(30,28,20,.05);
+  --f-ui: "IBM Plex Sans Arabic", "Inter", system-ui, sans-serif;
+  --f-en: "Inter", "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #15161a;
+    --surface: #1d1f24;
+    --surface-2: #262930;
+    --fg: #ece9e1;
+    --muted: #9b978b;
+    --line: #353840;
+    --accent: #8fd0bd;
+    --accent-ink: #0f1f1a;
+    --accent-soft: #1f3a34;
+    --en: #f1eee6;
+    --ar: #b9bfe6;
+    --chip-hover: #33363e;
+    --warn: #e0b56a;
+    --shadow: 0 1px 2px rgba(0,0,0,.4);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #15161a;
+  --surface: #1d1f24;
+  --surface-2: #262930;
+  --fg: #ece9e1;
+  --muted: #9b978b;
+  --line: #353840;
+  --accent: #8fd0bd;
+  --accent-ink: #0f1f1a;
+  --accent-soft: #1f3a34;
+  --en: #f1eee6;
+  --ar: #b9bfe6;
+  --chip-hover: #33363e;
+  --warn: #e0b56a;
+  --shadow: 0 1px 2px rgba(0,0,0,.4);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--f-ui);
+  line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 24px 64px; }
+header.top { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: flex-end; justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: 18px; }
+h1 { font-size: 1.7rem; margin: 0; font-weight: 700; text-wrap: balance; }
+.sub { color: var(--muted); margin: 4px 0 0; font-size: .95rem; }
+.theme-btn { font: inherit; font-size: .85rem; color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 14px; }
+.tab { font: inherit; border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 8px 16px; border-radius: 999px; cursor: pointer; font-weight: 600; font-family: var(--f-en); }
+.tab small { font-weight: 400; color: var(--muted); margin-inline-start: 6px; font-family: var(--f-ui); }
+.tab[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.tab[aria-selected="true"] small { color: var(--accent-ink); opacity: .8; }
+.search { width: 100%; font: inherit; padding: 11px 14px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); color: var(--fg); margin-bottom: 18px; }
+.search:focus, button:focus-visible, .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.level-desc { color: var(--muted); font-size: .92rem; margin: 0 0 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.lesson-card { text-align: start; font: inherit; color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; cursor: pointer; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.lesson-card:hover { border-color: var(--accent); }
+.lesson-card .num { font-family: var(--f-en); font-size: .8rem; color: var(--muted); font-weight: 600; letter-spacing: .04em; }
+.lesson-card .t-ar { font-weight: 600; font-size: 1.05rem; }
+.lesson-card .t-en { font-family: var(--f-en); color: var(--muted); font-size: .85rem; }
+.crumb { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.btn { font: inherit; color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; cursor: pointer; font-size: .9rem; }
+.btn:hover { border-color: var(--accent); }
+.lesson-head h2 { font-size: 1.35rem; margin: 0; font-weight: 700; }
+.lesson-head .t-en { font-family: var(--f-en); color: var(--muted); margin: 2px 0 0; }
+.tpl { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); margin-top: 14px; min-width: 0; }
+.tpl-top { display: flex; justify-content: space-between; gap: 8px; align-items: center; margin-bottom: 10px; }
+.tpl-num { font-family: var(--f-en); font-size: .8rem; color: var(--muted); font-weight: 600; }
+.tpl-badge { font-family: var(--f-en); font-size: .75rem; background: var(--accent-soft); color: var(--accent); padding: 2px 10px; border-radius: 999px; font-weight: 600; }
+.sentence { display: grid; gap: 6px; margin-bottom: 14px; }
+.s-en { font-family: var(--f-en); font-size: 1.15rem; color: var(--en); font-weight: 600; direction: ltr; text-align: left; overflow-wrap: anywhere; }
+.s-ar { font-size: 1.05rem; color: var(--ar); font-weight: 500; overflow-wrap: anywhere; }
+.s-tpl { font-size: .82rem; color: var(--muted); }
+.s-tpl .ltr { direction: ltr; display: inline-block; font-family: var(--f-en); }
+.slot { border-top: 1px dashed var(--line); padding-top: 10px; margin-top: 10px; }
+.slot-label { font-size: .85rem; color: var(--muted); margin-bottom: 6px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.slot-label b { color: var(--fg); font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font: inherit; border: 1px solid var(--line); background: var(--surface-2); color: var(--fg); border-radius: 999px; padding: 4px 11px; cursor: pointer; display: inline-flex; gap: 6px; align-items: baseline; font-size: .9rem; }
+.chip:hover { background: var(--chip-hover); }
+.chip .c-en { font-family: var(--f-en); direction: ltr; }
+.chip .c-ar { color: var(--muted); font-size: .82rem; }
+.chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.chip[aria-pressed="true"] .c-ar { color: var(--accent-ink); opacity: .85; }
+.empty { color: var(--muted); padding: 30px 0; text-align: center; }
+.foot { margin-top: 26px; color: var(--muted); font-size: .85rem; }
+.hit { display: inline-block; margin-inline-end: 6px; }
+.s-en-row { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.s-en-row .s-en { flex: 1; min-width: 0; }
+.sp { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface-2); color: var(--accent); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+.sp:hover { border-color: var(--accent); }
+.sp svg { width: 20px; height: 20px; }
+@media (max-width: 420px) {
+  h1 { font-size: 1.45rem; }
+  .tpl { padding: 14px; }
+  .s-en { font-size: 1.02rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>1000 قالب إنجليزي</h1>
+      <p class="sub">100 درس · من A1 إلى C1 · كل قالب مع ترجمته وكلماته المناسبة</p>
+    </div>
+    <button class="theme-btn" id="themeBtn" type="button">تبديل المظهر</button>
+  </header>
+
+  <nav class="tabs" id="tabs" role="tablist" aria-label="المستويات"></nav>
+  <input class="search" id="search" type="search" placeholder="ابحث في القوالب بالإنجليزي أو العربي…" aria-label="بحث">
+
+  <main id="app"></main>
+  <p class="foot">كل كلمة في بنك الكلمات تظهر فقط إذا كان مستواها مناسباً للقالب. اضغط على أي كلمة لتكوين الجملة.</p>
+</div>
+
+<script>
+const DATA = /*DATA*/null;
+const LEVEL_DESC = {
+  A1: "الأساسيات: التحية، الطلبات، الأسعار، الأرقام والوقت، الطعام والتنقل.",
+  A2: "الماضي والمستقبل، الحجوزات والمواعيد، السفر، المقارنات، الخطط.",
+  B1: "التجارب، الآراء والأسباب، المشكلات، النصائح، الشروط.",
+  B2: "التفاوض، الشكاوى، الكلام غير المباشر، المبني للمجهول، المواقف الرسمية.",
+  C1: "التحفظ والدقة، الاعتراض والتنازل، الحجج، التعبير المجازي والأسلوب الأكاديمي."
+};
+const LEVELS = DATA.map(l => l.level);
+const state = { level: "A1", lesson: null, query: "" };
+const $ = s => document.querySelector(s);
+const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+function say(text) {
+  try {
+    if (!("speechSynthesis" in window) || !text) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US";
+    u.rate = 0.9;
+    speechSynthesis.speak(u);
+  } catch (e) { /* speech not available in this viewer */ }
+}
+
+function safe(fn, fallback) { try { return fn(); } catch (e) { return fallback; } }
+function loadHash() {
+  const h = decodeURIComponent(location.hash.replace("#", ""));
+  const m = h.match(/^([ABC][12])(?:-(\d+))?$/);
+  if (m && LEVELS.includes(m[1])) {
+    state.level = m[1];
+    state.lesson = m[2] ? Number(m[2]) : null;
+  }
+}
+function setHash() {
+  const h = state.lesson ? `${state.level}-${state.lesson}` : state.level;
+  if (location.hash !== "#" + h) history.replaceState(null, "", "#" + h);
+}
+function levelObj(lv) { return DATA.find(l => l.level === lv); }
+function lessonObj(lv, n) { return levelObj(lv).lessons.find(l => l.n === n); }
+
+function renderTabs() {
+  const tabs = $("#tabs");
+  tabs.innerHTML = "";
+  DATA.forEach(l => {
+    const count = l.lessons.reduce((a, x) => a + x.templates.length, 0);
+    const b = document.createElement("button");
+    b.className = "tab";
+    b.type = "button";
+    b.setAttribute("role", "tab");
+    b.setAttribute("aria-selected", String(l.level === state.level));
+    b.innerHTML = `${l.level}<small>${count} قالب</small>`;
+    b.addEventListener("click", () => { state.level = l.level; state.lesson = null; render(); });
+    tabs.appendChild(b);
+  });
+}
+
+function fill(text, lang, picks, bank) {
+  let out = text;
+  for (const k of Object.keys(bank)) {
+    const w = picks[k] ? bank[k].words[picks[k]] : null;
+    const val = w ? w[lang] : `{${k}}`;
+    out = out.split(`{${k}}`).join(val);
+  }
+  return out;
+}
+
+function renderLessons() {
+  const lv = levelObj(state.level);
+  const q = state.query.trim().toLowerCase();
+  let html = `<p class="level-desc">${LEVEL_DESC[state.level]}</p><div class="grid">`;
+  lv.lessons.forEach(L => {
+    html += `<button class="lesson-card" type="button" data-n="${L.n}">
+      <span class="num">الدرس ${L.n} · ${state.level}</span>
+      <span class="t-ar">${L.title_ar}</span>
+      <span class="t-en">${L.title_en}</span>
+      <span class="t-en">${L.templates.length} قوالب</span>
+    </button>`;
+  });
+  html += `</div>`;
+  $("#app").innerHTML = html;
+  document.querySelectorAll(".lesson-card").forEach(b => b.addEventListener("click", () => {
+    state.lesson = Number(b.dataset.n); render(); window.scrollTo({ top: 0 });
+  }));
+}
+
+function templateCard(T, idx, L, level, picks, key) {
+  const slots = Object.keys(T.bank);
+  let slotsHtml = "";
+  slots.forEach(k => {
+    const s = T.bank[k];
+    const chips = s.words.map((w, i) => `<button class="chip" type="button" aria-pressed="${picks[k] === i}" data-key="${key}" data-slot="${k}" data-i="${i}">
+        <span class="c-en">${w.en}</span><span class="c-ar">${w.ar}</span></button>`).join("");
+    slotsHtml += `<div class="slot"><div class="slot-label"><b>${s.cat}</b><span>${s.words.length} كلمة مناسبة</span></div><div class="chips">${chips}</div></div>`;
+  });
+  return `<article class="tpl" data-key="${key}">
+    <div class="tpl-top"><span class="tpl-num">قالب ${idx}</span><span class="tpl-badge">${level}</span></div>
+    <div class="sentence">
+      <div class="s-en-row"><div class="s-en" dir="ltr">${fill(T.en, "en", picks, T.bank)}</div><button class="sp" type="button" aria-label="استمع إلى الجملة">${SPK}</button></div>
+      <div class="s-ar">${fill(T.ar, "ar", picks, T.bank)}</div>
+      <div class="s-tpl">القالب: <span class="ltr">${T.en}</span> ← ${T.ar}</div>
+    </div>
+    ${slotsHtml}
+  </article>`;
+}
+
+const picksStore = {};
+function getPicks(key) { if (!picksStore[key]) picksStore[key] = {}; return picksStore[key]; }
+
+function renderLesson() {
+  const L = lessonObj(state.level, state.lesson);
+  if (!L) { state.lesson = null; return renderLessons(); }
+  let html = `<div class="crumb"><button class="btn" type="button" id="back">← كل الدروس ${state.level}</button></div>
+    <div class="lesson-head"><h2>الدرس ${L.n}: ${L.title_ar}</h2><p class="t-en">Lesson ${L.n} · ${L.title_en}</p></div>`;
+  L.templates.forEach((T, i) => {
+    const key = `${state.level}-${L.n}-${i}`;
+    html += templateCard(T, i + 1, L, state.level, getPicks(key), key);
+  });
+  $("#app").innerHTML = html;
+  $("#back").addEventListener("click", () => { state.lesson = null; render(); });
+  bindChips();
+}
+
+function renderSearch() {
+  const q = state.query.trim().toLowerCase();
+  const lv = levelObj(state.level);
+  const hits = [];
+  lv.lessons.forEach(L => L.templates.forEach((T, i) => {
+    const text = (T.en + " " + T.ar).toLowerCase();
+    const wordsText = Object.values(T.bank).map(s => s.words.map(w => w.en + " " + w.ar).join(" ")).join(" ").toLowerCase();
+    if (text.includes(q) || wordsText.includes(q)) hits.push({ L, T, i });
+  }));
+  let html = `<p class="level-desc">${hits.length} نتيجة في ${state.level}</p>`;
+  if (!hits.length) html += `<div class="empty">لا توجد نتائج.</div>`;
+  hits.slice(0, 60).forEach(h => {
+    const key = `${state.level}-${h.L.n}-${h.i}`;
+    html += `<div class="hit-wrap"><div class="crumb"><span class="tpl-num">الدرس ${h.L.n} · ${h.L.title_ar}</span></div>${templateCard(h.T, h.i + 1, h.L, state.level, getPicks(key), key)}</div>`;
+  });
+  if (hits.length > 60) html += `<p class="level-desc">عرض أول 60 نتيجة. ضيّق البحث لرؤية المزيد.</p>`;
+  $("#app").innerHTML = html;
+  bindChips();
+}
+
+function bindChips() { /* chips use one delegated handler on #app, see init */ }
+
+$("#app").addEventListener("click", e => {
+  const sp = e.target.closest(".sp");
+  if (sp) { say(sp.closest(".tpl").querySelector(".s-en").textContent); return; }
+  const c = e.target.closest(".chip");
+  if (!c) return;
+  say(c.querySelector(".c-en").textContent);
+  const key = c.dataset.key, slot = c.dataset.slot, i = Number(c.dataset.i);
+  const p = getPicks(key);
+  p[slot] = p[slot] === i ? undefined : i;
+  const [lv, n, ti] = key.split("-");
+  const L = lessonObj(lv, Number(n));
+  const wrap = document.createElement("div");
+  wrap.innerHTML = templateCard(L.templates[Number(ti)], Number(ti) + 1, L, lv, p, key);
+  c.closest(".tpl").replaceWith(wrap.firstElementChild);
+});
+
+function render() {
+  renderTabs();
+  if (state.query.trim()) renderSearch();
+  else if (state.lesson) renderLesson();
+  else renderLessons();
+  setHash();
+}
+
+$("#search").addEventListener("input", e => { state.query = e.target.value; render(); });
+$("#themeBtn").addEventListener("click", () => {
+  const root = document.documentElement;
+  const dark = root.getAttribute("data-theme") === "dark" || (!root.getAttribute("data-theme") && matchMedia("(prefers-color-scheme: dark)").matches);
+  root.setAttribute("data-theme", dark ? "light" : "dark");
+});
+window.addEventListener("hashchange", () => { loadHash(); render(); });
+loadHash();
+render();
+</script>
+</body>
+</html>
